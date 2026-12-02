@@ -11,12 +11,23 @@
       "resizeMode": "contain",
       "backgroundColor": "#FAFBF7"
     },
+    "ios": {
+      "supportsTablet": true
+    },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/AppIcon.png",
         "backgroundColor": "#FAFBF7"
-      }
+      },
+      "package": "com.jemuelbeberino.kbbuddy"
     },
-    // ... keep the rest of your config
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8eeac2da-aeed-4527-b0c9-1a2fd2647d6a"
+      }
+    }
   }
 }
